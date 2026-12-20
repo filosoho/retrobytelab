@@ -4,8 +4,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "sass": "sass static/scss/main.scss static/css/main.css",
-    "sass:watch": "sass --watch static/scss:static/css"
+    "sass": "sass --no-source-map static/scss/main.scss static/css/main.css",
+    "sass:watch": "sass --no-source-map --watch static/scss:static/css"
   },
   "keywords": [],
   "author": "",
