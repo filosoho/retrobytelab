@@ -9,6 +9,6 @@ django-mathfilters==1.0.0
 django-utils-six==2.0
 
 python-dotenv==1.2.4
-gunicorn==24.1.1
+gunicorn==27.0.1
 psycopg2-binary==2.9.13
 dj-database-url==3.2.0
